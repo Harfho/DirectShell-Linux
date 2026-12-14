@@ -50,7 +50,8 @@ via `x11rb` and `zbus`, so no AT-SPI2 development libraries are needed.
 DirectShell for Linux is a port of DirectShell, Copyright (C) 2026 Martin
 Gehrken (IamLumae). You can use, modify, and distribute it freely. If you
 modify it and deploy it as a network service, you must share your source
-code. See [LICENSE](LICENSE) for the full license text.
+code. See [LICENSE](LICENSE) for the full license text and
+[COPYRIGHT](COPYRIGHT) for attribution details.
 
 ## Upstream
 
