@@ -1,6 +1,6 @@
 # DirectShell for Linux
 
-Linux port of DirectShell using AT-SPI2 over D-Bus.
+Linux port of [DirectShell](https://github.com/IamLumae/DirectShell) using AT-SPI2 over D-Bus.
 
 ## Overview
 
@@ -42,3 +42,17 @@ snapping, AT-SPI2 tree dumps into SQLite, and XTEST input injection all work
 against real applications (see `STATUS.md` for the verified matrix and
 `BUILD.md` for build/run instructions). It talks to X11 and D-Bus directly
 via `x11rb` and `zbus`, so no AT-SPI2 development libraries are needed.
+
+## License
+
+**GNU Affero General Public License v3.0 or later** (AGPL-3.0-or-later)
+
+DirectShell for Linux is a port of DirectShell, Copyright (C) 2026 Martin
+Gehrken (IamLumae). You can use, modify, and distribute it freely. If you
+modify it and deploy it as a network service, you must share your source
+code. See [LICENSE](LICENSE) for the full license text.
+
+## Upstream
+
+- [IamLumae/DirectShell](https://github.com/IamLumae/DirectShell) — the original
+  Windows implementation this port is based on.
